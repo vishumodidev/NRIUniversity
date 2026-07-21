@@ -1,0 +1,208 @@
+DAY 2: Requirement Engineering & Software Requirement Specification (SRS)
+Training Overview
+Duration: 2 Hours
+Project Focus: College Event Management System
+Learning Objectives
+At the end of this session, students will be able to:
+
+Understand the fundamental concepts of Requirement Engineering.
+Explain the critical importance of Requirement Gathering in the SDLC.
+Identify and categorize Project Stakeholders.
+Differentiate between Functional and Non-Functional Requirements.
+Create actionable User Stories.
+Structure and write a formal Software Requirement Specification (SRS).
+Prepare a comprehensive SRS document for a real-world project.
+Introduction
+Imagine a customer comes to your company and says, "I need a College Event Management System." As a software engineer, would you immediately start coding? No.
+
+Before writing a single line of code, you must understand exactly what the customer needs. This is where Requirement Engineering begins. It is the first and one of the most critical phases of Software Development. A small mistake during this phase can lead to project failure, increased costs, customer dissatisfaction, and significant project delays.
+What is Requirement Engineering?
+Definition: Requirement Engineering is the systematic process of collecting, analyzing, documenting, validating, and managing the requirements of a software system.
+
+In simple terms, it is the process of understanding precisely what the customer wants before building the software.
+Why is Requirement Engineering Important?
+Without proper requirements, the following risks emerge:
+
+Developers build the wrong software.
+Customers become unhappy.
+Project costs increase exponentially.
+Deadlines are missed.
+Software requires frequent, costly changes.
+Team members become confused and unaligned.
+
+According to industry studies, nearly 50% of software defects originate from incorrect or incomplete requirements, making this phase the backbone of a successful SDLC.
+The Requirement Engineering Process
+The workflow follows a logical progression:
+
+Requirement Gathering
+Requirement Analysis
+Requirement Specification
+Requirement Validation
+Requirement Management
+Step 1: Requirement Gathering
+This is the process of collecting information from stakeholders to understand:
+
+What the customer wants.
+What problems need to be solved.
+What features are required.
+What constraints exist.
+
+Example Scenario:
+A customer requests an "Event Management System." As a developer, you should ask targeted questions:
+
+Who will use the system?
+How many concurrent users are expected?
+Is it a web application or a mobile application?
+Should students register online?
+Should faculty approve registrations?
+Does the system require automated reports or certificates?
+Is email notification required for updates?
+Requirement Gathering Techniques
+Interview: Talk directly with stakeholders (e.g., asking a Principal who has permission to create events).
+Questionnaire: Collect data at scale using forms (e.g., checking if certificates are required).
+Observation: Watch how the current manual system functions.
+Brainstorming: Group meetings involving Admin, Faculty, and Developers to discuss features.
+Prototyping: Creating a simple UI (like an Event Registration Page) for early customer review.
+Stakeholders
+A stakeholder is anyone affected by the software. For a College Event Management System, stakeholders include:
+
+Stakeholder
+Primary Responsibility
+Student
+Register for events and view schedules
+Faculty
+View reports and manage event approvals
+Admin
+Create events and manage analytics
+Principal
+Review high-level reports and oversight
+
+Types of Requirements
+1. Functional Requirements
+These describe what the software should do.
+
+ID
+Functional Requirement
+FR-01
+Student can register for an account
+FR-02
+Admin can create and schedule a new event
+FR-03
+Student can view a list of upcoming events
+FR-04
+Faculty can generate registration reports
+
+2. Non-Functional Requirements
+These describe how the software should perform.
+
+Performance: System response time < 2 seconds.
+Security: Passwords must be encrypted using industry standards.
+Scalability: Application should support 1,000 concurrent users.
+Reliability & Availability: The system should be accessible 99.9% of the time.
+Software Requirement Specification (SRS)
+An SRS is a formal document that serves as the blueprint for the software project. It ensures all developers are aligned and reduces project risk.
+Standard SRS Structure
+Introduction
+Purpose & Scope
+Stakeholders
+Functional Requirements
+Non-Functional Requirements
+Assumptions & Constraints
+Use Case Diagrams
+User Stories & Acceptance Criteria
+User Stories
+A User Story describes a requirement from the user's perspective.
+Template: As a <Role>, I want to <Action>, So that <Benefit>.
+
+Example 1: As a Student, I want to register for an event, so that I can participate in technical competitions.
+Example 2: As an Admin, I want to create new events, so that students can register online.
+Acceptance Criteria
+These define when a feature is considered complete. For a Login Feature, criteria might include:
+
+Valid Email and Password entry.
+Successful redirection to the Dashboard.
+Error message for invalid credentials.
+Secure session creation.
+Hands-on Activity (30 Minutes)
+Students will prepare a preliminary SRS for the College Event Management System containing:
+
+Project Title, Introduction, and Scope.
+Stakeholder Identification.
+Functional Requirements (Min. 10).
+Non-Functional Requirements (Min. 5).
+User Stories & Use Cases (Min. 5 each).
+Assumptions and Constraints.
+Assignment
+Prepare a complete SRS for a Library Management System using the structure discussed in class today.
+Interview Preparation
+What is Requirement Engineering?
+Why is Requirement Gathering important?
+What is the purpose of an SRS document?
+Differentiate between Functional and Non-Functional Requirements.
+Who are stakeholders in a software project?
+Define a User Story and its template.
+What are Acceptance Criteria?
+List three Requirement Gathering techniques.
+What is a Use Case?
+Can software development begin without an SRS? Explain your reasoning.
+
+Here is a sample Software Requirement Specification (SRS) for a hypothetical Food Delivery App ("QuickBite"), structured to follow the standard engineering practices discussed in your training.-----Software Requirement Specification (SRS): QuickBite Food Delivery App
+
+1. Introduction
+
+QuickBite is an integrated digital platform designed to connect food-seeking customers with local restaurants and independent delivery partners. The system serves as a marketplace that manages the entire lifecycle of a food order, from discovery and payment to preparation and delivery tracking.
+
+
+2. Purpose & Scope
+Purpose: To streamline the food ordering process by providing a real-time, user-friendly interface that reduces order errors and optimizes delivery logistics.
+Scope: The platform includes a Mobile Application (iOS/Android) for customers, a Tablet/Web interface for restaurants, a Mobile App for delivery partners, and a centralized Admin Dashboard for platform monitoring.
+3. Stakeholders
+Customer: Browses menus, places orders, tracks delivery, and processes payments.
+Restaurant Partner: Manages menu items, pricing, operating hours, and incoming orders.
+Delivery Partner: Receives delivery requests, views pickup/drop-off locations, and updates delivery status.
+System Admin: Monitors platform health, manages user/restaurant accounts, and handles dispute resolutions.
+4. Functional Requirements
+FR-01 (Customer): Users can search for restaurants by location, cuisine, or rating.
+FR-02 (Customer): Users can add items to a digital cart and securely process payments (Credit/Debit/Wallet).
+FR-03 (Restaurant): Partners can toggle menu items as "Available" or "Out of Stock" in real-time.
+FR-04 (Delivery): Drivers can toggle their status as "Online" (available for orders) or "Offline."
+FR-05 (System): The system must generate an automated invoice after successful payment confirmation.
+FR-06 (Tracking): The system must provide real-time GPS location updates of the delivery driver to the customer.
+5. Non-Functional Requirements
+Performance: The app search function must return results within < 1 second.
+Security: All financial transactions must be PCI-DSS compliant and encrypted.
+Availability: The platform must maintain 99.9% uptime during peak hours (12:00 PM – 2:00 PM and 7:00 PM – 9:00 PM).
+Scalability: The architecture must support 10,000+ concurrent orders during promotional events.
+6. Assumptions & Constraints
+Assumptions: Users and delivery partners have stable internet connectivity and enabled GPS services on their mobile devices.
+Constraints: The system must comply with local food safety regulations and data privacy laws (e.g., GDPR or local equivalent). The payment gateway is limited to supported third-party providers.
+7. Use Case Descriptions
+Use Case: Order Food
+Actor: Customer
+Description: The customer selects a restaurant, adds items to the cart, proceeds to checkout, and completes the payment.
+Use Case: Dispatch Delivery
+Actor: System/Admin
+Description: The system automatically assigns an order to the nearest available delivery partner based on proximity and vehicle type.
+Use Case: Manage Menu
+Actor: Restaurant Partner
+Description: The partner updates prices, images, or availability of menu items, which immediately reflects on the customer app.
+8. User Stories & Acceptance Criteria
+
+User Story 1:
+As a Customer,
+I want to track my delivery in real-time on a map,
+So that I know exactly when my food will arrive.
+Acceptance Criteria:
+Map must load within 2 seconds of opening the "Track Order" screen.
+The driver's location must update at least every 5 seconds.
+The estimated time of arrival (ETA) must be visible.
+User Story 2:
+As a Restaurant Partner,
+I want to receive instant notifications for new orders,
+So that I can start preparing the food immediately.
+Acceptance Criteria:
+Push notification sound must trigger on the restaurant device within 3 seconds of order placement.
+The order details (items, quantity, special instructions) must be clearly visible on the screen.
+An "Accept" or "Reject" button must be present.
+
+
