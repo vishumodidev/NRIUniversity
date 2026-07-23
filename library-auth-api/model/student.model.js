@@ -10,11 +10,17 @@ const studentSchema = new mongoose.Schema({
         required: true,
         unique: true
     },
-    password: {
+    mobile: {
         type: String,
         required: true
+    },
+    course: {
+        type: String
+    },
+    department: {
+        type: String
     }
-})
+}, { timestamps: true })
 
 const Student = mongoose.model("Student", studentSchema);
 
