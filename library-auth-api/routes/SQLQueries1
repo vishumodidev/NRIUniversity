@@ -1,0 +1,66 @@
+CREATE DATABASE college_evnt_db;
+use college_evnt_db;
+
+create table Students(studentId INT PRIMARY KEY AUTO_INCREMENT, Name varchar(50),
+Email Varchar(30) unique ,
+Department varchar(30),
+Semister int);
+desc Students;
+
+INSERT INTO Students (StudentId,Name, Email, Department, Semister)
+VALUES (1,'Rahul', 'rahul@gmail.com', 'CSE', 5);
+
+-- Verify:
+SELECT * FROM Students;
+
+insert into Students values('Virat','virat@gmail.com','CSE',5)
+
+
+select Name,Department from Students;
+
+update Students SET semister=6 where studentId=1;
+
+update Students SET Department="AI ML" where studentId=4;
+
+
+INSERT INTO Students (studentId,Name, Email, Department, Semister)
+VALUES 
+    (2,'Priya', 'priya@gmail.com', 'ISE', 5),
+    (3,'Amit', 'amit@gmail.com', 'CSE', 3),
+    (4,'Neha', 'neha@gmail.com', 'ECE', 7),
+    (5,'Ravi', 'ravi@gmail.com', 'CSE', 5),
+    (6,'Anjali', 'anjali@gmail.com', 'ISE', 3);
+    
+    
+    update Students SET Department="AI ML" where Email="rahul@gmail.com"
+
+
+UPDATE Students SET Department = 'CSE';
+
+Delete from Students  where name="Rahul"
+
+select * from Students;
+
+select * from Students where Department="AI ML" AND Semister=5
+
+select * from Students where Name="Neha1" OR Semister=7
+
+select * from Students where Semister = 5
+
+select * from Students where Semister IN (3,7) AND Department="CSE" | Department="AI ML" 
+
+
+SELECT * FROM Students WHERE Name LIKE 'R%';
+SELECT * FROM Students WHERE Name LIKE '%a%';
+
+SELECT * FROM Students ORDER BY Name ASC;
+SELECT * FROM Students ORDER BY Name DESC;
+
+
+SELECT * FROM Students WHERE Department = 'CSE' ORDER BY Name ASC;
+
+SELECT * FROM Students WHERE Semister >= 5 ORDER BY Semister DESC;
+
+
+
+
