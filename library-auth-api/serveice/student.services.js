@@ -1,23 +1,20 @@
 const db = require("../config/db")
 
 exports.getAllStudents = async () => {
-    try {
-        const [rows] = await db.execute(`select StudentId,Name,Email,Department,Semister From Students`)
-        return { status: 200, message: "Students fetched successfully", data: rows };
-    } catch (err) {
-        console.log(err)
-        return { status: 500, message: "Failed to fetch students" }
-    }
+    const [rows] = await db.execute(`select StudentID as StudentId, Name, Email, Departmanet as Department, Semister From students`);
+    return rows;
 }
 
 exports.createStudents = async (studentData) => {
-    try {
-        const { Name, Email, Department, Semister } = studentData;
-        const sql = `INSERT INTO students(Name,Email,Department,Semister) VALUES(?,?,?,?)`;
-        const [rows] = await db.execute(sql, [Name, Email, Department, Semister]);
-        return { status: 201, message: "Student created successfully", data: rows }
-    } catch (err) {
-        console.log(err)
-        return { status: 500, message: "Failed to create student" }
-    }
+    console.log("Reached the services");
+    console.log(studentData);
+    
+    const Name = studentData.Name ?? null;
+    const Email = studentData.Email ?? null;
+    const Department = studentData.Department ?? studentData.Departmanet ?? null;
+    const Semister = studentData.Semister ?? studentData.Semester ?? null;
+
+    const sql = `INSERT INTO students(Name, Email, Departmanet, Semister) VALUES(?,?,?,?)`;
+    const [result] = await db.execute(sql, [Name, Email, Department, Semister]);
+    return { StudentId: result.insertId, Name, Email, Department, Semister };
 }
