@@ -18,10 +18,10 @@ export default function Navbar() {
                         <Home size={20} />
 
                     </NavLink>
-                    <NavLink to="/" className={({ isActive }) =>
+                    <NavLink to="/add" className={({ isActive }) =>
                         `nav-link ${isActive ? 'active' : ''}`}
                         title="Add Faculty">
-                        <Home size={20} />
+                        <PlusCircle size={20} />
 
                     </NavLink>
                 </div>

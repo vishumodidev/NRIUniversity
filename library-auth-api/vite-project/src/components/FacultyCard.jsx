@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { mail, Phone, BookOpen, Edit2, Trash } from 'lucide-react'
+import { Mail, Phone, BookOpen, Edit2, Trash } from 'lucide-react'
 
 
 export default function FacultyCard({ faculty, onDelete }) {
@@ -14,7 +14,7 @@ export default function FacultyCard({ faculty, onDelete }) {
                 <div className="header-text">
                     <h3>{faculty.name}</h3>
                     <p className="department">{faculty.department}</p>
-                    <p className="role">{faculty.role}</p>
+                    <p className="role">{faculty.designation || faculty.role}</p>
                 </div>
                 <div className="card-body">
                     <p><BookOpen size={16} /> <strong>Dept:</strong> {faculty.department}</p>

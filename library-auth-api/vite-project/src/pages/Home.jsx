@@ -4,11 +4,11 @@ import FacultyList from "../components/FacultyList";
 export default function Home() {
     const { faculties, loading, error, removeFaculty } = useFaculty();
 
-    const handleDelete = async () => {
-        if (window.confirm('Are You Sure you want to dlete this record ?')) {
-            await removeFaculty(id)
+    const handleDelete = async (id) => {
+        if (window.confirm('Are you sure you want to delete this record?')) {
+            await removeFaculty(id);
         }
-    }
+    };
 
     return (
         <>
