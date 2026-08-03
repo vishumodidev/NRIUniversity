@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 import { signin } from "../services/auth.services";
 
 export const Login = () => {
@@ -16,7 +16,6 @@ export const Login = () => {
     const handleInputChange = (e) => {
         setFormData({ ...formData, [e.target.name]: e.target.value });
     };
-
     const handleSubmit = async (e) => {
         e.preventDefault();
         setLoading(true);
@@ -25,14 +24,14 @@ export const Login = () => {
         try {
             const data = await signin({ email, password });
 
-            if (data.token) {
+            if (data && data.token) {
                 localStorage.setItem('token', data.token);
                 navigate('/dashboard');
             } else {
-                setError(data.message || "Login failed");
+                setError(data?.message || "Login failed");
             }
         } catch (err) {
-            setError("Something went wrong. Please try again.");
+            setError(err.response?.data?.message || "Something went wrong. Please try again.");
             console.error(err);
         } finally {
             setLoading(false);
@@ -73,6 +72,12 @@ export const Login = () => {
                         {loading ? 'Logging in...' : 'Login'}
                     </button>
                 </form>
+                <div className="text-center text-sm text-gray-600">
+                    Don't have an account?{" "}
+                    <Link to="/register" className="text-blue-600 hover:underline">
+                        Register
+                    </Link>
+                </div>
             </div>
         </div>
     );

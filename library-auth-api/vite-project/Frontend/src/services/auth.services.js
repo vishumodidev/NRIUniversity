@@ -7,7 +7,8 @@ export const signup = async (userData) => {
         const res = await axios.post(`${API_URL}/register`, userData)
         return res.data
     } catch (error) {
-        console.log(error)
+        console.error(error)
+        throw error;
     }
 }
 
@@ -16,6 +17,7 @@ export const signin = async (userData) => {
         const res = await axios.post(`${API_URL}/login`, userData)
         return res.data
     } catch (error) {
-        console.log(error)
+        console.error(error)
+        throw error;
     }
 }
